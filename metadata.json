@@ -1,0 +1,6 @@
+{
+  "name": "Beyond Faheem Transfer",
+  "description": "Send Anything. Anywhere. Instantly. A peer-to-peer direct file transfer web application by Beyond Faheem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
